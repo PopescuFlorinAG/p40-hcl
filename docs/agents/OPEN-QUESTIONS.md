@@ -1,10 +1,10 @@
 # OPEN-QUESTIONS.md — Întrebări deschise (P40 · HCL)
 
-## Q-001 · Localitatea și sursa primară a HCL-urilor
+## Q-001 · Structura endpoint-ului de căutare HCL Sibiu și formatul PDF-urilor
 - **Status:** open
 - **Date:** 2026-12-10
-- **Question:** Care este localitatea aleasă pentru P40, ce structură are pagina Monitorului Oficial Local a primăriei și există procese-verbale cu voturi nominale pe ultimii 2 ani?
-- **Impact:** Decide adaptorul de colectare (crawler), fixtures-urile și formatul de extragere a voturilor (`DATA.md`).
+- **Question:** Ce endpoint intern apelează `https://e-serviciielectronice.sibiu.ro/Registratura/RegistruHCL` pentru căutare/paginare și în ce măsură PDF-urile HCL/PV din Sibiu (2024–2026) conțin text nativ vs. scanări, respectiv voturi nominale?
+- **Impact:** Decide implementarea adaptorului de colectare pentru Sibiu și a parserului de voturi din procesele-verbale (`DATA.md`).
 
 ## Q-002 · Taxonomia temelor și nevoile interlocutorului
 - **Status:** open

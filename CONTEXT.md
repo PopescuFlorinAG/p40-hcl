@@ -8,7 +8,7 @@
 - **Curator**: rol cu permisiuni de revizuire a clasificărilor pe teme, confirmare a legăturilor ambigue între HCL-uri și validare a voturilor extrase din procese-verbale.
 - **Abonat**: utilizator autentificat care urmărește teme, cuvinte-cheie sau străzi și primește notificări.
 
-## Variabilele proiectului (de completat după interviu / colectare date)
-- **Localitatea**: *de stabilit în `DATA.md` (minim 2 ani de HCL-uri reale)*
+## Variabilele proiectului
+- **Localitatea**: Municipiul Sibiu, Județul Sibiu (`DATA.md`: `e-serviciielectronice.sibiu.ro/Registratura/RegistruHCL` + `www.sibiu.ro/consiliu/procese`)
 - **Taxonomia temelor**: `urbanism`, `buget`, `taxe`, `patrimoniu`, `social`, `mediu`, `transport`, `educatie`, `administratie` (rafinată după interviu)
 - **Extracție procese-verbale**: ce se extrage automat vs. ce se marchează `nedeterminat` pentru curator
