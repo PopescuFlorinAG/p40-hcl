@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: hcl-web
+    runtime: node
+    plan: free
+    region: frankfurt
+    branch: main
+    autoDeploy: true
+    buildCommand: npm ci && npm run build
+    startCommand: node dist/db/migrate.js && node dist/db/seed.js && npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase:
+          name: hcl-db
+          property: connectionString
+      - key: SESSION_SECRET
+        generateValue: true
+
+databases:
+  - name: hcl-db
+    plan: free
+    region: frankfurt
+    databaseName: hcl_prod
+    user: hcl_user
