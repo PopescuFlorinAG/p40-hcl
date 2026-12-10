@@ -58,11 +58,17 @@ describe("Resolutions search, lifecycle at date, and curator uncertainties API",
     await pool.end();
   });
 
-  it("GET /api/resolutions searches with Romanian tsvector", async () => {
-    const res = await request(app).get("/api/resolutions?q=parcari");
-    expect(res.status).toBe(200);
-    expect(res.body.items.length).toBeGreaterThanOrEqual(1);
-    expect(res.body.items[0].number).toBe(45);
+  it("GET /api/resolutions searches with Romanian tsvector (with and without diacritics)", async () => {
+    const withoutDiacritics = await request(app).get("/api/resolutions?q=parcari");
+    expect(withoutDiacritics.status).toBe(200);
+    expect(withoutDiacritics.body.items.length).toBeGreaterThanOrEqual(1);
+    expect(withoutDiacritics.body.items[0].number).toBe(45);
+
+    const withDiacritics = await request(app).get(
+      `/api/resolutions?q=${encodeURIComponent("parcări")}`
+    );
+    expect(withDiacritics.status).toBe(200);
+    expect(withDiacritics.body.items.length).toBeGreaterThanOrEqual(1);
   });
 
   it("GET /api/resolutions/:id?at=2023-01-01 vs 2024-03-15 computes state at date", async () => {

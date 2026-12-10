@@ -65,7 +65,9 @@ export function createResolutionsRouter(pool: Pool): Router {
 
     if (q && q.length > 0) {
       params.push(q);
-      conditions.push(`search_tsv @@ websearch_to_tsquery('romanian', $${params.length})`);
+      conditions.push(
+        `search_tsv @@ websearch_to_tsquery('romanian', immutable_unaccent($${params.length}))`
+      );
     }
     if (year !== undefined) {
       params.push(year);
