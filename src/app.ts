@@ -5,6 +5,7 @@ import type { Pool } from "pg";
 import { attachUser } from "./middleware/auth";
 import { createAuthRouter } from "./routes/auth";
 import { createPagesRouter } from "./routes/pages";
+import { createResolutionsRouter } from "./routes/resolutions";
 
 export interface AppConfig {
   pool: Pool;
@@ -43,6 +44,7 @@ export function createApp(config: AppConfig): Express {
 
   app.use(createPagesRouter());
   app.use(createAuthRouter(config.pool, config.sessionSecret, config.isProduction));
+  app.use(createResolutionsRouter(config.pool));
 
   app.use((err: Error, _req: Request, res: Response, _next: NextFunction) => {
     console.error("Unhandled error:", err.message);

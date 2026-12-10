@@ -26,3 +26,12 @@
 - **Rejected:** `localStorage` pentru JWT și fallback `process.env.SESSION_SECRET || 'dev-secret'`.
 - **Evidence:** `src/config/env.ts`, `src/middleware/auth.ts`
 - **Source:** user · confidence high
+
+## D-004 · Rezolvarea referințelor ambigue între HCL-uri fără ghicire
+- **Status:** approved
+- **Date:** 2026-12-10
+- **Rule:** Când o referință din text nu conține anul (ex. „art. 3 din HCL nr. 45”), rezolvarea încearcă mai întâi anul din contextul imediat al frazei, apoi unicitatea în catalog înaintea datei hotărârii curente; dacă există 2+ candidate sau 0 candidate, legătura este marcată `ambiguous` și trimisă curatorului, fără a afecta calculul stării până la confirmare.
+- **Why:** Previne falsificarea stării juridice („abrogată” vs „în vigoare”) atunci când există hotărâri cu același număr în ani diferiți.
+- **Rejected:** Alegerea automată a celei mai recente hotărâri cu același număr.
+- **Evidence:** `src/domain/referenceParser.ts`, `src/domain/hclLifecycle.ts`, `tests/referenceParser.test.ts`
+- **Source:** user · confidence high
