@@ -3,7 +3,8 @@
 Aplicație web care adună hotărârile consiliului local (HCL), extrage textul din PDF-uri, le face căutabile full-text în limba română, le clasifică pe teme, leagă hotărârile între ele (`modifică` / `abrogă` / `completează`) pentru a calcula starea „în vigoare la data X” și extrage voturile din procesele-verbale.
 
 ## Status curent (Ziua 1 · Punctele A și B)
-- **Live URL**: *în curs de conectare pe Render (vezi [docs/DEPLOY.md](docs/DEPLOY.md))*
+- **Live URL**: https://hcl-ke73.onrender.com
+- **Repository**: https://github.com/PopescuFlorinAG/p40-hcl
 - **Ce este gata**:
   - Schelet Express + TypeScript + PostgreSQL cu migrări versionate și seed
   - Endpoint `GET /health` cu verificare reală PostgreSQL (`SELECT 1`)

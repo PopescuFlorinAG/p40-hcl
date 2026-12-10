@@ -5,10 +5,10 @@ Regulă: nu marcăm nimic `OK` fără `file:line` și nume de test real care tre
 ## Gate-uri Lab 2 (Punctele A, B, C)
 | ID | Cerință | Status | Cod (`file:line`) | Test | Dovadă live |
 |---|---|---|---|---|---|
-| G-A1 | Deploy live HTTPS stabil (Render), `/health` verifică DB | PARTIAL | `src/app.ts` | `tests/health.test.ts` | După push + conectare Render |
-| G-A2 | Pagină `/login` + autentificare pe roluri cu cookie HttpOnly | PARTIAL | `src/routes/auth.ts` | `tests/auth.test.ts` | După push + conectare Render |
-| G-A3 | Migrații automate + seed conturi de test la deploy | PARTIAL | `src/db/migrate.ts`, `src/db/seed.ts` | `tests/auth.test.ts` | `scripts/smoke.sh` |
-| G-B1 | CI GitHub Actions cu Postgres real, teste și `ledger-lint.py` | PARTIAL | `.github/workflows/ci.yml` | `npm test` în CI | `gh run list` |
+| G-A1 | Deploy live HTTPS stabil (Render), `/health` verifică DB | OK | `src/app.ts:24-37` | `tests/health.test.ts` (`GET /health returns 200`) | `https://hcl-ke73.onrender.com/health` (`scripts/smoke.sh`) |
+| G-A2 | Pagină `/login` + autentificare pe roluri cu cookie HttpOnly | OK | `src/routes/auth.ts:34-127` | `tests/auth.test.ts` (`abonat can login...`, `admin can login...`) | `https://hcl-ke73.onrender.com/login` (`scripts/smoke.sh`) |
+| G-A3 | Migrații automate + seed conturi de test la deploy | OK | `src/db/migrate.ts:5-54`, `src/db/seed.ts:10-42` | `tests/auth.test.ts` (`beforeAll`) | `scripts/smoke.sh` (3 conturi PASS) |
+| G-B1 | CI GitHub Actions cu Postgres real, teste și `ledger-lint.py` | OK | `.github/workflows/ci.yml:1-40` | `npm test` în CI | `gh run 48521509890` (verde) |
 | G-C1 | Input uman real (`DATA.md` + `INTERVIEW.md`) | TODO | — | — | — |
 
 ## Cerințe funcționale (Must) P40

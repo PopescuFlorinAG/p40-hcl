@@ -9,13 +9,13 @@
 - **Evidence:** `package.json`, `src/app.ts`
 - **Source:** user · confidence high
 
-## D-002 · Hosting pe Render (Web Service + PostgreSQL)
+## D-002 · Hosting pe Render (Web Service) + Neon (PostgreSQL)
 - **Status:** approved
 - **Date:** 2026-12-10
-- **Rule:** Aplicația este deployată pe Render (Web Service + Render Managed PostgreSQL) cu deploy automat la fiecare merge pe `main` și HTTPS gestionat de Render.
-- **Why:** Oferă URL public stabil cu HTTPS, bază de date PostgreSQL persistentă, variabile de mediu injectate pe server și deploy automat din GitHub fără administrare manuală de VPS.
+- **Rule:** Aplicația este deployată pe Render (Web Service Docker, `https://hcl-ke73.onrender.com`) cu deploy automat din `main` și HTTPS gestionat de Render, conectată la PostgreSQL persistent pe Neon (`eu-central-1`).
+- **Why:** Oferă URL public stabil cu HTTPS, bază de date PostgreSQL persistentă fără limitarea de 1 DB free per cont din Render, variabile de mediu injectate pe server și deploy automat din GitHub.
 - **Rejected:** Tuneluri locale (interzise), Vercel + DB extern (limitări pentru worker-ul asincron de ingestie/OCR).
-- **Evidence:** `render.yaml`, `docs/DEPLOY.md`
+- **Evidence:** `Dockerfile`, `docs/DEPLOY.md`, `scripts/smoke.sh`
 - **Source:** user · confidence high
 
 ## D-003 · Autentificare prin cookie HttpOnly semnat și fără secrete fallback
