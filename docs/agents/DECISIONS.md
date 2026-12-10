@@ -35,3 +35,12 @@
 - **Rejected:** Alegerea automată a celei mai recente hotărâri cu același număr.
 - **Evidence:** `src/domain/referenceParser.ts`, `src/domain/hclLifecycle.ts`, `tests/referenceParser.test.ts`
 - **Source:** user · confidence high
+
+## D-005 · Ingestia textului HCL Sibiu din HTML-ul DetaliuHCL
+- **Status:** approved
+- **Date:** 2026-12-10
+- **Rule:** Crawler-ul pentru Sibiu colectează lista de hotărâri din `https://e-serviciielectronice.sibiu.ro/Registratura/RegistruHCLResults?jsonQuery=...` și extrage textul complet, titlul și data adoptării direct din HTML-ul paginilor `DetaliuHCL?nr=...&an=...`, fără a descărca PDF-urile scanate de pe `www.sibiu.ro`.
+- **Why:** `e-serviciielectronice.sibiu.ro` are `robots.txt` 404 (permis) și publică textul complet al fiecărei hotărâri direct în HTML (`div.se-hot-detaliu'`), în timp ce `www.sibiu.ro/robots.txt` interzice scraping-ul (`Disallow: /` pentru `User-agent: *`).
+- **Rejected:** Scraping automat pe `www.sibiu.ro/ro2/pdfYYYY/*.pdf` (ar încălca `robots.txt`).
+- **Evidence:** `src/crawler/sibiuParser.ts`, `src/crawler/sibiuCrawler.ts`, `tests/fixtures/sibiu/`
+- **Source:** user · confidence high

@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+        <base href='https://e-serviciielectronice.sibiu.ro/' />
+        <link rel='shortcut icon' type='image/png' href='/StaticCustom/Favicon' />
+    <title>Servicii electronice - Detaliu HCL</title>
+    <meta name="viewport" content="width=device-width" />
+    <link rel="stylesheet" type="text/css" href="Content/vendor/bootstrap/bootswatch-flatly/bootstrap-3.3.7.min.css" />
+    <link rel="stylesheet" type="text/css" href="Content/vendor/bootstrap/ie10-viewport-bug-workaround.css" />
+    <link rel="stylesheet" type="text/css" href="Content/vendor/bootstrap-datepicker/bootstrap-datepicker3-1.7.1.min.css" />
+    <link rel="stylesheet" type="text/css" href="Content/vendor/select2/select2.min.css" />
+    <link rel="stylesheet" type="text/css" href="Content/vendor/select2/select2-bootstrap.min.css" />
+    <link rel="stylesheet" type="text/css" href="Content/vendor/dropzone/dropzone.css" />
+    <link rel="stylesheet" type="text/css" href="Content/vendor/lightbox/css/lightbox.min.css" />
+    <link rel="stylesheet" type="text/css" href="Content/vendor/summernote/summernote-lite.min.css" />
+        
+    <link href="Fonts/FontFaces_Lato.css" rel="stylesheet" />
+    <link href="Fonts/FontFaces_Montserrat.css" rel="stylesheet" />
+    <link href="Fonts/FontFaces_Roboto.css" rel="stylesheet" />
+    <link href="Fonts/font-awesome/v5.15.4/css/all.css" rel="stylesheet" />
+    <link rel="stylesheet" type="text/css" href="Content/generated/style.css?v=1Oj-fjLpPnCffVRa_AwOtNDp3BSI93KTWQH-HmT2iys" />
+    <link rel="stylesheet" type="text/css" href="Content/core/breadcrumb_taxe.css" />
+    <link rel="stylesheet" type="text/css" href="Content/core/bugetare.css" />
+    <link rel="stylesheet" type="text/css" href="Content/core/googlemaps.css" />
+    <link rel="stylesheet" type="text/css" href="Content/core/rating.css" />
+    <link rel="stylesheet" type="text/css" href="Content/core/messages.css" />
+    <link rel="stylesheet" type="text/css" href="Content/core/new_style.css" />
+    <link rel="stylesheet" type="text/css" href="Content/core/cookie_consent.css" />
+    <link rel="stylesheet" type="text/css" href="StaticCustom/ThemeCss" />
+
+
+</head>
+<body class=" is-not-auth view-mode-full">
+        <input type='hidden' name='FrontendContext' id='FrontendContext' value='eyJEYXRhQmFnIjp7fSwiU2ltcGxlRmVlZGJhY2siOltdfQ==' autocomplete='off' class='' />
+
+
+<section id="header-top">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6 mt-2">
+                <img class="logo img-responsive" title="Primăria Sibiu" src="/StaticCustom/Asset?filename=logo2.png">
+            </div>
+            <div class="col-md-6 text-right">
+                <h1 class="pm-title"><img class="poca" src="/StaticCustom/Asset?filename=poca.png"></h1>
+            </div>
+        </div>
+    </div>
+</section>
+
+<header>
+    <nav class="navbar navbar-default">
+        <div class="container">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-collapse" aria-expanded="false" aria-controls="navbar">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <a class="navbar-brand" href="https://e-administratie.sibiu.ro/cmsSE/">
+                    Portal Servicii Electronice
+                </a>
+            </div>
+            <div id="navbar-collapse" class="collapse navbar-collapse">
+                <ul class="nav navbar-nav navbar-right">
+                    <li class="dropdown show-if-admin">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                            Admin <span class="caret"></span>
+                        </a>
+                        <ul class="dropdown-menu">
+    <li><a href="/OrganizationAdmin/ListTeams">Listă echipe</a></li>
+    <li class="show-if-developer"><a href="/AdminLists/ListCategoriesBusinessProcessType">Listă categorii demersuri</a></li>
+    <li><a href="/AccountsAdmin/CitizensSearch">Listă cetățeni</a></li>
+    <li><a href="/Trust/Enrollments">Listă înrolări semnătură</a></li>
+    <li><a href="/AccountsAdmin/ListClerks">Listă funcționari</a></li>
+    <li><a href="/OrganizationAdmin/ListRoles">Listă roluri</a></li>
+    <li><a href="/AdminBusinessLists">Liste soluție</a></li>
+    <li role="separator" class="divider show-if-developer"></li>
+    <li class="show-if-developer"><a href="/Configuration/Core">Configurare <strong>core</strong></a></li>
+    <li class="show-if-developer"><a href="/Configuration/Secrets">Configurare <strong>secrets</strong></a></li>
+    <li class="show-if-developer"><a href="/Configuration/Dashboards">Configurare <strong>dashboards</strong></a></li>
+    <li class="show-if-developer"><a href="/Configuration/Solution">Configurare <strong>soluție</strong></a></li>
+    <li role="separator" class="divider show-if-developer"></li>
+    <li class="show-if-developer"><a href="/ControlPanel">Panou de control</a></li>
+    <li class="show-if-developer"><a href="/ControlPanel/CustomSolution">Custom Solution</a></li>
+    <li class="show-if-developer"><a href="/ControlPanel/Logs">Logs</a></li>
+    <li class="show-if-developer"><a href="/ControlPanel/AuditSearch">Audit</a></li>
+    <li class="show-if-developer"><a href="/ControlPanel/KioskApiPlayground">Kiosk API Playground</a></li>
+    <li class="show-if-developer"><a href="/ControlPanel/InternalApiPlayground">Internal API Playground</a></li>
+    <li role="separator" class="divider show-if-developer"></li>
+    <li class="show-if-developer"><a href="/AdminLists">Administrare liste (core)</a></li>
+    <li role="separator" class="divider show-if-developer"></li>
+    <li class="show-if-developer"><a href="/AdminData">Administrare date</a></li>
+</ul>
+                    </li>
+                    <li class="show-if-clerk">
+                        <a href="/Processes/Search">
+                            Lista solicitări
+                        </a>
+                    </li>
+                    <li class="show-if-clerk">
+                        <a href='https://e-administratie.sibiu.ro/cmsSE/media/documente_pdf/Manual%20utilizare%20functionar%20PM%20Sibiu.pdf'>
+                            Manual utilizare funcționar
+                        </a>
+                    </li>
+
+
+
+                    <li class="hide-if-not-auth">
+                        <a href="https://e-administratie.sibiu.ro/cmsSE/categories">
+                            Catalog servicii
+                        </a>
+                    </li>
+                    <li class="hide-if-not-auth hide-if-clerk">
+                        <a href="/Processes">
+                            Solicitările mele
+                        </a>
+                    </li>
+                    <li class="hide-if-not-auth hide-if-clerk">
+                    </li>
+                    <li class="hide-if-not-auth">
+                        <a href="/PrivateSpace">
+                            <span class="glyphicon glyphicon-user" aria-hidden="true"></span> &nbsp; 
+                        </a>
+                    </li>
+
+                    <li class="hide-if-not-auth">
+                        <div class="logout-button-container">
+                            <form method="post" action="/Auth/LogOut">
+                                <button type="submit" class="btn btn-sm btn-danger btn-logout" data-toggle="tooltip" data-placement="bottom" title="Deconectare">
+                                    <span class="glyphicon glyphicon-log-out" aria-hidden="true"></span>
+                                </button>
+                            </form>
+                        </div>
+                    </li>
+
+                    <li class="hide-if-auth">
+                        <a href="/Public/RegisterAccountWithPersonalData">
+                            Cont nou
+                        </a>
+                    </li>
+
+                    <li class="hide-if-auth">
+                        <a href="/Public/Login">
+                            Autentificare
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>    <script type="text/javascript" src="Scripts/vendor/jquery/jquery-3.6.3.min.js"></script>
+    <script type="text/javascript" src="Scripts/app/viewmode.js"></script>
+
+    
+
+    
+
+    
+       
+
+
+
+
+    
+
+    
+
+
+
+    
+
+
+    <div>
+
+                <style>
+    h3 { display: block; /*not flex!*/}
+    </style>    
+
+    <div class="container mt-3 se-hot-div">
+            <h1 class="se-hot-name">Hotărârea nr. 1 din 2025</h1>
+            <h2 class="se-hot-titlu">HOTĂRÂREA NR. 1
+privind utilizarea excedentului bugetar</h2>
+            <div class="se-hot-detaliu'"><span><!doctype html public "-//w3c//dtd html 4.0 //en"> 
+<HTML>
+<HEAD>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=windows-1250">
+<TITLE>25h1</TITLE>
+</HEAD>
+
+<style type="text/css">
+<!--
+BODY {background: #FFFFFF; color: #000066}
+H1 {font-family: Arial, Times, serif; font-size: 12pt; font-style: normal; text-align: center; font-weight: bold}
+h2 { font-family: Arial, Times, serif; font-size: 12pt; font-style: normal; font-weight: normal; text-align: center}
+h3 { font-family: Arial, Times, serif; font-size: 10pt; font-style: normal; font-weight: normal; text-align: center}
+p { font-family: Arial, Times, serif; font-size: 10pt; font-style: normal; font-weight: normal; text-align: left}
+h4 { font-family: Arial, Times, serif; font-size: 10pt; font-style: normal; font-weight: normal; text-align: left}
+td { font-family: "Arial", Times, serif; font-size: 10pt; font-style: normal; font-weight: normal; text-align: left ; color: #000066}
+-->
+</style>
+<BODY bgcolor="#FFFFFF">
+<h3>JUDETUL SIBIU<br/>
+  CONSILIUL LOCAL AL MUNICIPIULUI SIBIU<br/><br/>
+</h3>
+<h1><u>HOTARÂREA NR. 1</u><br>
+  <br>
+  <strong>privind utilizarea excedentului bugetar</strong></h1>
+<p>&nbsp;</p>
+<p align="justify">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Consiliul Local al Municipiului Sibiu întrunit în sedinta extraordinarã din data de 08.01.2025,<br/>
+Analizând:<br/>
+&nbsp;&nbsp;&nbsp;<strong>-</strong> referatul de aprobare nr. 167/08.01.2025 privind promovarea Proiectului de hotãrâre pentru utilizarea excedentului bugetar, întocmit de initiator primar Astrid Cora Fodor,<br/>
+&nbsp;&nbsp;&nbsp;<strong>-</strong> raportul de specialitate nr. 172/08.01.2025 prin care Directia Economicã propune aprobarea utilizãrii excedentului bugetar,<br/>
+Vãzând avizul Comisiei pentru buget, finante, patrimoniu,<br/>
+În conformitate cu prevederile art.58 alin.1 si art.70 din Legea nr.273/2006 privind finantele publice locale, actualizatã,<br/> 
+În temeiul prevederilor art.129 alin.2 lit.b) si alin.4 lit.a), art.139 alin.3 si ale art. 196 alin.1 lit. a), art.243 alin.1 lit a) din O.U.G. nr. 57/2019 privind Codul Administrativ,</p>
+<p>&nbsp;</p>
+<h1>HOTARASTE :<br>
+<br></h1>
+<p><strong><u>Art.1.</u></strong> Se aprobã acoperirea definitivã a deficitului sectiunii de  dezvoltare a anului 2024, din excedentul bugetar al anilor precedenti cumulat la finele anului 2023, pentru sursa de finantare integral de la bugetul local - sursa A - cu suma de 108.390.267,48 lei.</p>
+<p><strong><u>Art.2.</u></strong> Se aprobã utilizarea întregului excedent bugetar pentru acoperirea temporarã a eventualelor goluri de casã care se pot  crea pânã la aprobarea bugetului local pentru anul 2025, iar dupã aprobarea acestuia, utilizarea integralã a excedentului bugetului local în sumã totalã de 320.300.325,49 lei, pentru sursa de finantare integral de la bugetul local - sursa A, astfel:<br><br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>-</strong> suma de 312.277.277,01 lei - pentru finantarea cheltuielilor sectiunii de dezvoltare aferentã bugetului local al Municipiului Sibiu pe anul 2025,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>-</strong> suma de 8.023.048,48 lei, pentru finantarea cheltuielilor sectiunii de functionare aferentã bugetului local al Municipiului Sibiu pe anul 2025.</p>
+<p><strong><u>Art.3.</u></strong> Directia Economicã din cadrul aparatului de specialitate al Primarului Municipiului Sibiu va asigura executarea prevederilor prezentei hotãrâri.</p>
+<p><br/>
+  <br/>
+  Adoptatã în Sibiu la data de 08.01.2025.<br>
+  <br>
+  <br>
+</p>
+<p><strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Presedinte de sedintã,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Ionuț Ciprian Ghișe</strong></p>
+<p><strong><br>
+      <br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CONTRASEMNEAZÃ,<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Secretar General<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dorin Ilie Nistor</strong><br>
+</p>
+<p><br/>
+  Obs:pentru intreaga hotarare scanata vezi: <a href="https://www.sibiu.ro/ro2/pdf2025/HCL_1_2025.pdf" target="_blank"><strong><u>HCL nr. 1/2025.pdf</u></strong></a></p>
+</BODY>
+</HTML></span></div>
+    </div>
+
+    </div>
+
+
+<footer class="cnt-footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 text-center">
+                <span>© 2022 - 2026 Primăria Municipiului Sibiu</span>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <script type="text/javascript" src="Scripts/vendor/underscore/underscore-min.js"></script>
+    <script type="text/javascript" src="Scripts/vendor/backbone/backbone.min.js"></script>
+    <script type="text/javascript" src="Scripts/vendor/bootstrap/bootstrap.min-3.4.1.js"></script>
+    <script type="text/javascript" src="Scripts/vendor/bootstrap-datepicker/bootstrap-datepicker-1.7.1.min.js"></script>
+    <script type="text/javascript" src="Scripts/vendor/bootstrap-datepicker/bootstrap-datepicker.ro-1.7.1.js"></script>
+    <script type="text/javascript" src="Scripts/vendor/select2/select2.min.js"></script>
+    <script type="text/javascript" src="Scripts/vendor/select2/ro.js"></script>
+    <script type="text/javascript" src="Scripts/vendor/moment/moment.min.js"></script>
+    <script type="text/javascript" src="Scripts/vendor/dropzone/dropzone.js"></script>
+    <script type="text/javascript" src="Scripts/vendor/indsoft-ratingstar/ratingstar.js"></script>
+    <script type="text/javascript" src="Scripts/vendor/indsoft-texteditor/TextEditor.js"></script>
+    <script type="text/javascript" src="Scripts/vendor/indsoft-googlemaps/markerclusterer.js"></script>
+    <script type="text/javascript" src="Scripts/vendor/indsoft-googlemaps/GoogleMaps.js"></script>
+    <script type="text/javascript">
+        var GoogleMapAPIKey = '';
+        const gmapElement = document.querySelector('.gmap');
+        if (gmapElement) {
+            const script_gm_api = document.createElement('script');
+            script_gm_api.type = 'text/javascript';
+            script_gm_api.src = 'https://maps.googleapis.com/maps/api/js?key=' + GoogleMapAPIKey + '&callback=initMap';
+            document.head.appendChild(script_gm_api);
+        }
+    </script>
+    <script type="text/javascript" src="Scripts/vendor/fast-text-encoding/text.js"></script>
+    <script type="text/javascript" src="Scripts/vendor/base64js/base64js.min.js"></script>
+    <script type="text/javascript" src="Scripts/vendor/modernizr/modernizr-custom.js"></script>
+    <script type="text/javascript" src="Scripts/vendor/lightbox/js/lightbox.min.js"></script>
+    <script type="text/javascript" src="Scripts/vendor/tweetnacl-js/nacl.min.js"></script>
+    <script type="text/javascript" src="https://www.google.com/recaptcha/api.js?hl=ro"></script>
+    <script type="text/javascript" src="Scripts/vendor/summernote/summernote-lite.min.js"></script>
+    <script type="text/javascript" src="Scripts/others/InputMask/jquery.inputmask.bundle.min.js"></script>
+
+        
+
+        <script type="text/javascript" src="bundles/app.min.js?v=hYg-8RHaRi-MObIqEXow8b3oiihS1tX4jE_Tmpg2aaQ"></script>
+
+        
+
+    <script type="text/javascript" src="StaticCustom/FrontOfficeComponentsJs"></script>
+
+    <div class="original-csrf-token">
+    <input name="X-My-CSRF-Token" type="hidden" value="CfDJ8H4-e72KvXBGoACE2JLU5YTTn2m_rDptxNGzkzLVDfCwxAtpL2WcBXCz97XwpHXOMbazjO0STo82sJYK64vumxEyQeawPxMb7HoiYqV3SL6fQe4YDMkGDGpECuILWv_2lcFW4Scf0XtplUN8-8_rEdU" />
+</div>
+
+<script type="text/javascript">
+    window.csrf_token = $(".original-csrf-token input").val();
+
+    $.ajaxSetup({
+        cache: false,
+        beforeSend: function (xhr, settings) {
+            if (!/^(GET|HEAD|OPTIONS|TRACE)$/i.test(settings.type) && !this.crossDomain) {
+                xhr.setRequestHeader("X-My-CSRF-Token", window.csrf_token);
+            }
+        }
+    });
+
+    $(function () {
+        enableProtectionOnForms();
+
+        App.Events.on("core:view-loaded", function () {
+            enableProtectionOnForms();
+        });
+
+        function enableProtectionOnForms() {
+            $("form[method='post']").each(function () {
+                enableProtectionOnForm($(this));
+            });
+        }
+
+        function enableProtectionOnForm(form) {
+            var tokenInput = form.find("input[name='X-My-CSRF-Token']");
+
+            if (tokenInput.length) {
+                tokenInput.val(window.csrf_token);
+            } else {
+                $("<input>").attr({
+                    type: "hidden",
+                    name: "X-My-CSRF-Token",
+                    value: window.csrf_token
+                }).appendTo(form);
+            };
+        }
+    });
+</script>
+    <script type="text/template" id="Templates_MyModal_Basic">
+    <div class="modal-dialog <%= data.extraClasses %>" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title"><%= data.title %></h4>
+            </div>
+            <div class="modal-body">
+                <div class="payload"></div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal"><%= data.closeButtonText %></button>
+                <button type="submit" class="btn <%= data.submitButtonClass %> my-action-button"><%= data.submitButtonText %></button>
+            </div>
+        </div>
+    </div>
+</script>
+
+<script type="text/template" id="Templates_MyModal_NoSubmit">
+    <div class="modal-dialog <%= data.extraClasses %>" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title"><%= data.title %></h4>
+            </div>
+            <div class="modal-body">
+                <div class="payload"></div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-default" data-dismiss="modal"><%= data.closeButtonText || "Închide" %></button>
+            </div>
+        </div>
+    </div>
+</script>
+
+<script type="text/template" id="Templates_MyModal_NoButtons">
+    <div class="modal-dialog <%= data.extraClasses %>" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title"><%= data.title %></h4>
+            </div>
+            <div class="modal-body">
+                <div class="payload"></div>
+            </div>
+        </div>
+    </div>
+</script>
+
+<script type="text/template" id="Templates_MyModal_ClientSide_Simple">
+    <div class="modal-dialog <%= data.extraClasses %>" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title"><%= data.title %></h4>
+            </div>
+            <div class="modal-body">
+                <div class="payload">
+                    <%= data.payload %>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn <%= data.submitButtonClass || " btn-primary" %>" data-dismiss="modal"><%= data.submitButtonText || "OK" %></button>
+            </div>
+        </div>
+    </div>
+</script>
+
+<script type="text/template" id="Templates_MyModal_ClientSide_WithSubmit">
+    <div class="modal-dialog <%= data.extraClasses %>" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                <h4 class="modal-title"><%= data.title %></h4>
+            </div>
+            <div class="modal-body">
+                <div class="payload">
+                    <%= data.payload %>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn standalone-button <%= data.submitButtonClass || " btn-primary" %>" data-dismiss="modal"><%= data.submitButtonText || "OK" %></button>
+            </div>
+        </div>
+    </div>
+</script>
+
+<script type="text/template" id="Template_Popup">
+    <div class="popup-container">
+        <div class="popup">
+            <div class="modal-dialog" role="document" tabindex="-1">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h4 class="modal-title"><%= model.title %></h4>
+                    </div>
+                    <div class="modal-body">
+                        <p><%= model.message %></p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary btn-<%= model.type %>">OK</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</script>
+
+    <script type="text/template" id="Templates_Summary_NaturalPerson">
+    <div class="panel panel-default panel-condensed">
+        <div class="panel-heading">
+            <div class="panel-title">
+                <%= model.Nume %> <%= model.Prenume %> <strong title="Cod numeric personal"><%= model.CNP %></strong>
+            </div>
+        </div>
+        <div class="panel-body">
+            <% if (model.CISerie || model.CINumar) { %>
+            <div title="Carte de identitate">
+                <i class="fas fa-id-card"></i> <%= model.CISerie %> <%= model.CINumar %>
+            </div>
+            <% } %>
+
+            <div title="Telefon">
+                <i class="fas fa-phone"></i> <%= model.Telefon %>
+            </div>
+        </div>
+    </div>
+</script>
+
+<script type="text/template" id="Templates_Summary_NaturalPerson_WithoutCI">
+    <div class="panel panel-default panel-condensed">
+        <div class="panel-heading">
+            <div class="panel-title">
+                <%= model.Nume %> <%= model.Prenume %> <strong title="Cod numeric personal"><%= model.CNP %></strong>
+            </div>
+        </div>
+        <div class="panel-body">
+            <div title="Telefon">
+                <i class="fas fa-phone"></i> <%= model.Telefon %>
+            </div>
+        </div>
+    </div>
+</script>
+
+<script type="text/template" id="Templates_Summary_LegalPerson">
+    <div class="panel panel-default panel-condensed">
+        <div class="panel-heading">
+            <div class="panel-title">
+                <%= model.Denumire %> <strong title="Cod de identificare"><%= model.CUI %></strong>
+            </div>
+        </div>
+        <div class="panel-body">
+            <div title="Nr. Registrul Comerțului">
+                <i class="fas fa-stamp"></i> <%= model.NrRegCom %>
+            </div>
+
+            <div title="Telefon">
+                <i class="fas fa-phone"></i> <%= model.Telefon %>
+            </div>
+        </div>
+    </div>
+</script>
+
+<script type="text/template" id="Templates_Summary_RepresentativePerson">
+    <div class="panel panel-default panel-condensed">
+        <div class="panel-heading">
+            <div class="panel-title">
+                <%= model.Nume %> <%= model.Prenume %> <strong title="Cod numeric personal"><%= model.CNP %></strong>
+            </div>
+        </div>
+        <div class="panel-body">
+            <% if (model.CISerie || model.CINumar) { %>
+            <div title="Carte de identitate">
+                <i class="fas fa-id-card"></i> <%= model.CISerie %> <%= model.CINumar %>
+            </div>
+            <% } %>
+
+            <div title="Telefon">
+                <i class="fas fa-phone"></i> <%= model.Telefon %>
+            </div>
+            <div title="Calitate reprezentant">
+                <i class="fas fa-suitcase"></i> <%= model.InCalitateDe %>
+            </div>
+        </div>
+    </div>
+</script>
+
+<script type="text/template" id="Templates_Summary_Address">
+     <div class="panel panel-default panel-condensed">
+        <div class="panel-heading">
+            <div class="panel-title">
+                Adresă
+            </div>
+        </div>
+        <div class="panel-body">
+            <div title="Adresă">
+                <i class="fas fa-map-marker"></i>
+                <%= _.compact([
+                    model.Adr_Judet || model.Adr_IdJudet,
+                    model.Adr_Localitate || model.Adr_IdLocalitate,
+                    model.Adr_Strada || model.Adr_IdStrada,
+                    model.Adr_Nr ? "nr. " + model.Adr_Nr : null,
+                    model.Adr_Bloc ? "bl. " + model.Adr_Bloc : null,
+                    model.Adr_Scara ? "sc. " + model.Adr_Scara : null,
+                    model.Adr_Etaj ? "et. " + model.Adr_Etaj : null,
+                    model.Adr_Ap ? "ap. " + model.Adr_Ap : null
+                    ]).join(", ")
+                %>   
+            </div>
+        </div>
+    </div>
+</script>
+
+
+    <div class="hidden core-version">4.20261112.79.276d7f9bfed02c8e20ff34baa0f42ca5c1f2247a.Development</div>
+    <div class="hidden custom-solution-version">4.20261110.66.8eb5bd7ab1ad3e23f6e01782793af3ec14c06b11.main</div>
+</body>
+</html>

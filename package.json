@@ -10,6 +10,7 @@
     "lint": "tsc --noEmit",
     "migrate": "tsx src/db/migrate.ts",
     "seed": "tsx src/db/seed.ts",
+    "crawl:sibiu": "tsx src/crawler/runSibiu.ts",
     "test": "vitest run"
   },
   "dependencies": {

@@ -14,7 +14,7 @@ Regulă: nu marcăm nimic `OK` fără `file:line` și nume de test real care tre
 ## Cerințe funcționale (Must) P40
 | ID | Cerință | Status | Cod (`file:line`) | Test | Dovadă live |
 |---|---|---|---|---|---|
-| M-01 | Colectare automată HCL (crawler politicos + fixtures) | TODO | — | — | — |
+| M-01 | Colectare automată HCL (crawler politicos + fixtures) | PARTIAL | `src/crawler/sibiuParser.ts:81-177`, `src/crawler/sibiuCrawler.ts:75-182` | `tests/sibiuCrawler.test.ts` (`Sibiu HTML parsers`, `Sibiu crawler DB integration`) | Așteaptă rulare CI / ingestie live |
 | M-02 | Extragere text PDF (nativ / OCR) + calitate + corecție | TODO | — | — | — |
 | M-03 | Căutare full-text cu evidențiere și filtre | TODO | — | — | — |
 | M-04 | Clasificare pe teme cu reguli și revizuire manuală | TODO | — | — | — |
@@ -29,7 +29,7 @@ Regulă: nu marcăm nimic `OK` fără `file:line` și nume de test real care tre
 | T-01 | Pipeline asincron cu coadă, retry și documente otrăvite | TODO | — | — | — |
 | T-02 | Full-text cu dicționar românesc (`tsvector`) | PARTIAL | `src/db/migrations/002_hcl_schema.sql:11-13`, `src/routes/resolutions.ts:66-68` | `tests/resolutionsApi.test.ts` (`GET /api/resolutions searches with Romanian tsvector`) | După ingestie Sibiu |
 | T-03 | Detecția legăturilor ca funcție pură pe text | OK | `src/domain/referenceParser.ts:38-58` | `tests/referenceParser.test.ts` (5 teste `extractReferences`) | CI `npm test` |
-| T-04 | Crawler cu `robots.txt` și ritm politicos | TODO | — | — | — |
+| T-04 | Crawler cu `robots.txt` și ritm politicos | PARTIAL | `src/crawler/robots.ts:82-182` | `tests/sibiuCrawler.test.ts` (`robots.txt policy & polite fetcher`) | Unit tests PASS; așteaptă CI |
 | TW-01 | Rezolvarea referințelor ambigue cu context (an / dată) | OK | `src/domain/referenceParser.ts:64-135` | `tests/referenceParser.test.ts` (5 teste `resolveReference`) | CI `npm test` |
 | TW-02 | Calculul stării `"în vigoare la data X"` + pagină incertitudini | PARTIAL | `src/domain/hclLifecycle.ts:44-103`, `src/routes/resolutions.ts:144-160` | `tests/hclLifecycle.test.ts` (5 teste), `tests/resolutionsApi.test.ts` | API live, lipsește UI curator |
 | TW-03 | Extragerea voturilor din PV cu marcare `"nedeterminat"` | TODO | — | — | — |
