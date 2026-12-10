@@ -19,10 +19,10 @@
 - **Source:** user · confidence high
 
 ## D-003 · Autentificare prin cookie HttpOnly semnat și fără secrete fallback
-- **Status:** PROPOSAL
+- **Status:** approved
 - **Date:** 2026-12-10
 - **Rule:** Sesiunile folosesc token-uri semnate stocate exclusiv în cookie-uri `HttpOnly`, `SameSite=Lax` și `Secure` în producție (`NODE_ENV=production`), cu `SESSION_SECRET` obligatoriu în mediu (aplicația refuză pornirea dacă lipsește).
 - **Why:** Previne furtul de token prin XSS (spre deosebire de `localStorage`) și elimină riscul rulării în producție cu un secret implicit nesigur.
 - **Rejected:** `localStorage` pentru JWT și fallback `process.env.SESSION_SECRET || 'dev-secret'`.
 - **Evidence:** `src/config/env.ts`, `src/middleware/auth.ts`
-- **Source:** agent proposal · confidence high
+- **Source:** user · confidence high
