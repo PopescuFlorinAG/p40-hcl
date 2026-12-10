@@ -61,8 +61,10 @@ describe("Resolutions search, lifecycle at date, and curator uncertainties API",
   it("GET /api/resolutions searches with Romanian tsvector (with and without diacritics)", async () => {
     const withoutDiacritics = await request(app).get("/api/resolutions?q=parcari");
     expect(withoutDiacritics.status).toBe(200);
-    expect(withoutDiacritics.body.items.length).toBeGreaterThanOrEqual(1);
-    expect(withoutDiacritics.body.items[0].number).toBe(45);
+    expect(withoutDiacritics.body.items).toHaveLength(2);
+    expect(
+      withoutDiacritics.body.items.map((i: { number: number }) => i.number)
+    ).toContain(45);
 
     const withDiacritics = await request(app).get(
       `/api/resolutions?q=${encodeURIComponent("parcări")}`
